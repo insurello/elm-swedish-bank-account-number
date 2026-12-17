@@ -4,7 +4,7 @@
     "postinstall": "elm-tooling install"
   },
   "devDependencies": {
-    "elm-test": "0.19.1-revision11",
+    "elm-test": "0.19.3-0",
     "elm-tooling": "1.12.0"
   }
 }
